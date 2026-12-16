@@ -119,7 +119,7 @@ jobs:
           
           wait
           
-echo "所有源码及llvm-Clang18工具链初始化完成！"
+          echo "所有源码及llvm-Clang18工具链初始化完成！"
           echo "所有源码及llvm-Clang18工具链初始化完成！"
           echo "正在去除 ABI 保护 & 去除 dirty 后缀..."
           rm common/android/abi_gki_protected_exports_* || true
